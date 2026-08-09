@@ -1,10 +1,10 @@
 # CARTA3D
 
-Repository with the code to reproduce the results of the article "Towards the exploration of astrophysical datacubes through volumetric rendering within CARTA", which presents a 3D rendering widget within [CARTA](https://cartavis.org/) and the analysis of its performance. Notice that the widget that is being tested is a prototype and is not part of the official CARTA release.
+Repository with the code to reproduce the results of the article "Towards the exploration of astrophysical datacubes through volumetric rendering within CARTA", which presents a 3D rendering widget within the [Cube Analysis and Rendering Tool for Astronomy](https://cartavis.org/) and the analysis of the widget's performance. Notice that the widget is a prototype and is not part of a public CARTA release.
 
 ## Requirements
 
-Install CARTA source from branch `ixaka/render3d`: [Frontend](https://github.com/CARTAvis/carta-frontend/tree/ixaka/render3d) and [backend](https://github.com/CARTAvis/carta-backend/tree/ixaka/render3d).
+Install CARTA source from branch `ixaka/render3d`, use tag `render3d-v0.1` to be safe: [Frontend](https://github.com/CARTAvis/carta-frontend/tree/render3d-v0.1) and [backend](https://github.com/CARTAvis/carta-backend/tree/render3d-v0.1).
 
 Install Playwright for JavaScript (Even though our tests are for JavaScript they are easy to translate to Python).
 
